@@ -1,0 +1,22 @@
+analyze_resume:
+  description: Extract key skills, experience, and achievements from the resume
+  expected_output: A structured summary of the candidate
+  agent: resume_analyzer
+
+analyze_job:
+  description: Extract key requirements, responsibilities, and skills from the job description
+  expected_output: A structured summary of job expectations
+  agent: job_analyzer
+
+create_application:
+  description: >
+    Using the outputs from previous tasks (resume analysis and job analysis),
+    generate:
+    - Professional Summary
+    - Tailored Resume Highlights
+    - Cover Letter
+
+    Do NOT use placeholders.
+    Use actual data from inputs.
+
+  agent: application_strategist
